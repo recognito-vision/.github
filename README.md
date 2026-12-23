@@ -34,3 +34,8 @@ Contact us for our on-premise Face Recognition, Liveness Detection SDKs deployme
     &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://hub.docker.com/u/recognito" style="display: flex; align-items: center;"><img src="https://recognito.vision/wp-content/uploads/2024/03/docker_64_cl.png" style="width: 32px; margin-right: 5px;"/></a>
     &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.youtube.com/@Recognito-Ltd" style="display: flex; align-items: center;"><img src="https://recognito.vision/wp-content/uploads/2024/04/youtube_64_cl.png" style="width: 32px; margin-right: 5px;"/></a>
 </p>
+
+
+### Developer News
+
+- **[DeepFakeShield Face Liveness API](https://deepfakeshield.online/deepfake-detection-api/)** — Add hosted face liveness checks to your app with API credit packs.
