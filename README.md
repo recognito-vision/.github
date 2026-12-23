@@ -38,4 +38,4 @@ Contact us for our on-premise Face Recognition, Liveness Detection SDKs deployme
 
 ### Developer News
 
-- **[DeepFakeShield Face Liveness API](https://deepfakeshield.online/deepfake-detection-api/)** — Add hosted face liveness checks to your app with API credit packs.
+- **DeepFakeShield Face Liveness** — Try the [online detector](https://deepfakeshield.online/face-liveness-detector/) or integrate the [Face Liveness Detection API](https://deepfakeshield.online/deepfake-detection-api/) with API credit packs.
